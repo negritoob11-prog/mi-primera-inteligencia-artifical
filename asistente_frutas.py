@@ -21,4 +21,7 @@ resultado = identificar_fruta(150, "rojo")
 print("Resultado:", resultado)
 
 print(resultado)
-
+print("Identificador de frutas")
+print("Asistente inteligente de frutas")- peso = 100
++ peso = 150
++ color = "rojo"
